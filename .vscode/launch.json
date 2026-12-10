@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Copilot run (AdRefreshRunner)",
+      "request": "launch",
+      "mainClass": "com.qa.sumit.msn.AdRefreshRunner",
+      "projectName": "msn-ads-runner",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD": "1" },
+      "args": ""
+    },
+    {
+      "type": "java",
+      "name": "MSN geos run (MsnGeosRunner)",
+      "request": "launch",
+      "mainClass": "com.qa.sumit.msn.MsnGeosRunner",
+      "projectName": "msn-ads-runner",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD": "1" },
+      "args": ""
+    },
+    {
+      "type": "java",
+      "name": "US sections run (MsnSectionsRunner)",
+      "request": "launch",
+      "mainClass": "com.qa.sumit.msn.MsnSectionsRunner",
+      "projectName": "msn-ads-runner",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD": "1" },
+      "args": ""
+    }
+  ]
+}
